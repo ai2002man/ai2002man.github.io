@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://asees-co.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/about"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/contact"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/container-rental</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/container-rental"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/container-rental"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/coverage</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/coverage"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/coverage"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/licences</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/licences"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/licences"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/sell-scrap</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/sell-scrap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/sell-scrap"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/services/container-rental</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/services/container-rental"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/services/container-rental"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/services/scrap-buying</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/services/scrap-buying"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/services/scrap-buying"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/services/waste-management</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/services/waste-management"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/services/waste-management"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/services/waste-transportation</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/services/waste-transportation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/services/waste-transportation"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/services"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/services"/>
+  </url>
+  <url>
+    <loc>https://asees-co.com/team</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://asees-co.com/team"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asees-co.com/en/team"/>
+  </url>
+</urlset>

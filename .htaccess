@@ -1,0 +1,9 @@
+# ASEES clean URLs on Apache/Hostinger
+RewriteEngine On
+
+# Hide .html while keeping the uploaded files unchanged.
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?]
+RewriteRule ^(.*)\.html$ /$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*?)/?$ $1.html [L]
